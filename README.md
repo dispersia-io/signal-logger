@@ -11,13 +11,29 @@
 
 Signal Logger is a logger that allows you to send stylized or custom messages to a variety of services.
 
+**Table of contents:**
+
+- [Advantages](#advantages)
+- [Installation](#installation)
+- [Getting started](#getting-started)
+  - [Logging](#logging)
+  - [Enable/disable logging](#enabledisable-logging)
+  - [Log deduplication](#log-deduplication)
+- [Log providers](#log-providers)
+  - [Console](#console)
+  - [Mattermost](#mattermost)
+  - [Telegram](#telegram)
+  - [JetBrains Space](#jetbrains-space)
+  - [JetBrains YouTrack](#jetbrains-youtrack)
+  - [Create a custom provider](#create-a-custom-provider)
+
 ## Advantages
 
-✨ Logging to an unlimited number of services with on call
+❇️ Logging to an unlimited number of services with on call
 
-✨ Built-in console, Telegram, Mattermost and JetBrains Space log providers
+❇️ Built-in console, Telegram, Mattermost and JetBrains Space log providers
 
-✨ The ability to create your own log providers
+❇️ The ability to create your own log providers
 
 ## Installation
 
@@ -118,7 +134,7 @@ logger.info({
 });
 ```
 
-### Enable and disable logging
+### Enable/disable logging
 
 The logger supports disabling logging. This may be necessary, for example, to prevent messages from being displayed in production.
 
@@ -177,3 +193,23 @@ const logger = new Logger({
   // …
 });
 ```
+
+## Log providers
+
+### Console
+
+Built-in provider outputting logs to the console.
+
+#### Parameters
+
+- `enabled` - A value indicating the ability to log.
+
+### Mattermost
+
+### Telegram
+
+### JetBrains Space
+
+### JetBrains YouTrack
+
+### Create a custom provider
